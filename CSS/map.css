@@ -1,0 +1,268 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+min-height: 100vh;
+background: linear-gradient(180deg, #0B0F14 0%, #162231 100%);
+display: flex;
+flex-direction: column;
+font-family: 'Courier New', Courier, monospace;
+color: #E2E8F0;
+overflow-x: hidden;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 16px;
+font-size: 13px;
+color: #E2E8F0;
+padding: 20px;
+}
+
+header .Logo {
+white-space: nowrap;
+}
+
+header .Logo h1 {
+margin: 0;
+font-size: 20px;
+letter-spacing: 2px;
+}
+
+.navigation-header {
+display: flex;
+gap: 18px;
+align-items: center;
+flex-wrap: wrap;
+}
+
+.navigation-header .PlayTest {
+background: rgba(56, 189, 248, 0.15);
+border: 1px solid #2f9fcf;
+color: #E2E8F0;
+padding: 10px 24px;
+cursor: pointer;
+font-family: 'Courier New', Courier, monospace;
+}
+
+.navigation-header .PlayTest:hover {
+background: rgba(56, 189, 248, 0.3);
+}
+
+header a {
+font-size: 15px;
+text-decoration: none;
+color: #94a3b8;
+}
+
+header a:hover,
+header a.active {
+color: #dfebff;
+}
+
+.Main {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+flex: 1;
+width: 100%;
+max-width: 1100px;
+margin: 0 auto;
+padding: 20px;
+animation: fadeInUp 0.6s ease forwards;
+}
+
+.Main h2 {
+font-size: clamp(20px, 3vw, 28px);
+letter-spacing: 3px;
+margin: 0 0 8px 0;
+color: #E2E8F0;
+text-align: center;
+}
+
+.hint {
+color: #94A3B8;
+margin: 0 0 28px 0;
+text-align: center;
+max-width: 700px;
+}
+
+.workspace {
+display: flex;
+justify-content: center;
+align-items: stretch;
+gap: 32px;
+flex-wrap: wrap;
+width: 100%;
+}
+
+.map-column {
+flex: 1 1 360px;
+max-width: 500px;
+display: flex;
+flex-direction: column;
+}
+
+.info-column {
+flex: 1 1 280px;
+max-width: 360px;
+display: flex;
+flex-direction: column;
+}
+
+.box-title {
+font-size: 13px;
+color: #38BDF8;
+margin-bottom: 8px;
+letter-spacing: 1px;
+}
+
+.map-grid {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 12px;
+width: 100%;
+}
+
+.map-sector {
+aspect-ratio: 1 / 1;
+background: rgba(15, 23, 42, 0.65);
+border: 1px solid rgba(56, 189, 248, 0.45);
+padding: 10px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+cursor: pointer;
+overflow: hidden;
+word-wrap: break-word;
+animation: fadeInUp 0.4s ease forwards;
+}
+
+.map-sector:hover {
+background: rgba(56, 189, 248, 0.18);
+border-color: #38BDF8;
+}
+
+.map-sector.alert {
+border-color: #F87171;
+background: rgba(248, 113, 113, 0.14);
+}
+
+.map-sector.cleared {
+border-color: #4ADE80;
+background: rgba(74, 222, 128, 0.12);
+}
+
+.sector-id {
+font-size: 11px;
+color: #38BDF8;
+}
+
+.sector-name {
+font-size: clamp(10px, 1.4vw, 13px);
+color: #E2E8F0;
+font-weight: bold;
+line-height: 1.2;
+}
+
+.sector-status {
+font-size: 10px;
+color: #94a3b8;
+}
+
+.map-info {
+flex: 1;
+min-height: 240px;
+background: rgba(15, 23, 42, 0.6);
+border: 1px solid rgba(56, 189, 248, 0.4);
+padding: 18px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+gap: 16px;
+font-size: 13px;
+line-height: 1.5;
+}
+
+.info-actions {
+display: flex;
+gap: 10px;
+flex-wrap: wrap;
+}
+
+.btn-action {
+flex: 1 1 130px;
+background: rgba(56, 189, 248, 0.15);
+border: 1px solid #2f9fcf;
+color: #E2E8F0;
+padding: 10px 14px;
+cursor: pointer;
+font-family: 'Courier New', Courier, monospace;
+font-size: 12px;
+}
+
+.btn-action:disabled {
+opacity: 0.45;
+cursor: not-allowed;
+}
+
+.btn-action:not(:disabled):hover {
+background: rgba(56, 189, 248, 0.3);
+}
+
+.status-bar {
+margin-top: 25px;
+padding: 10px 25px;
+border: 1px solid rgba(248, 113, 113, 0.5);
+color: #F87171;
+font-size: 14px;
+letter-spacing: 2px;
+text-align: center;
+max-width: 100%;
+}
+
+.status-bar.success {
+color: #4ADE80;
+border-color: #4ADE80;
+}
+
+#nextBtn {
+display: none;
+margin-top: 15px;
+padding: 10px 28px;
+background: rgba(74, 222, 128, 0.15);
+border: 1px solid #4ADE80;
+color: #4ADE80;
+font-family: 'Courier New', Courier, monospace;
+letter-spacing: 2px;
+cursor: pointer;
+}
+
+#nextBtn:hover {
+background: rgba(74, 222, 128, 0.3);
+box-shadow: 0 0 15px rgba(74, 222, 128, 0.35);
+}
+
+footer {
+text-align: center;
+padding: 20px;
+color: #64748B;
+font-size: 11px;
+}
+
+@keyframes fadeInUp {
+from {
+opacity: 0;
+transform: translateY(12px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}

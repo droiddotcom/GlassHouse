@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>«Ключ из теней»</title>
+     <link rel="stylesheet" href="/CSS/shadow.css">
+     <script src="JS/shadow.js" defer></script>
+</head>
+<body>
+<header>
+
+        <div class='Logo'>
+            <h1>Glass House // SYS_12</h1>
+        </div>
+
+        <nav class="navigation-header">
+        <a href="index.html">«Главная»</a>
+        <a href="shadow.html">«Ключ из теней»</a>
+        <a href="#">«Стеклянная стена»</a>
+        <a href="#">«Шкала полезности»</a>
+        <a href="#">«Карта лагеря»</a>
+        <button class="PlayTest">ПЛЕЙТЕСТ</button>
+    </nav>
+</header>
+
+<div class="Main">
+    <h2>[ МОДУЛЬ 1 // КЛЮЧ ИЗ ТЕНЕЙ ]</h2>
+    <p class="hint">Перетаскивайте предметы в камере, чтобы их тени сложились</p>
+
+
+    <div class="workspace">
+
+        <div class="box-wrapper">
+            <div class="box-title">КАМЕРА 04 // ОБЪЕКТЫ</div>
+            <div class="room-box" id="room">
+                <div class="item" id="item-1" data-shadow="shadow-1">КРУЖКА</div>
+                <div class="item" id="item-2" data-shadow="shadow-2">КЛЮЧ</div>
+                <div class="item" id="item-3" data-shadow="shadow-3">СТЕРЖЕНЬ</div>
+
+            </div>
+        </div>
+
+        <div class="box-wrapper">
+            <div class="box-title">СТЕНА-ЭКРАН // ПРОЕКЦИЯ</div>
+            <div class="wall-box" id="wall">
+               <div class="key-target" id="target"></div>
+               <div class="shadow" id="shadow-1"></div>
+              <div class="shadow" id="shadow-2"></div>
+              <div class="shadow" id="shadow-3"></div>
+             </div>
+        </div>
+
+
+    </div>
+
+    
+
+
+
+    <div class="status-bar" id="status">СТАТУС ЗАМКА: ЗАБЛОКИРОВАННО (0/3)</div>
+    <button id="nextBtn">ДАЛЬШЕ</button>
+
+</div>    
+
+<footer>
+    GLASS HOUSE // ПРОТОТИП ПЛЕЙТЕСТА • 2026
+</footer>
+    
+
+</body>
+</html>

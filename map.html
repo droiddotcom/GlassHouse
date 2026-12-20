@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>«Карта лагеря»</title>
+    <link rel="stylesheet" href="/CSS/map.css">
+    <script src="JS/map.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="Logo">
+        <h1>Glass House // SYS_12</h1>
+    </div>
+
+    <nav class="navigation-header">
+        <a href="index.html">«Главная»</a>
+        <a href="shadow.html">«Ключ из теней»</a>
+        <a href="wall.html">«Стеклянная стена»</a>
+        <a href="scale.html">«Шкала полезности»</a>
+        <a href="map.html" class="active">«Карта лагеря»</a>
+        <button class="PlayTest" id="playtestBtn">ПЛЕЙТЕСТ</button>
+    </nav>
+</header>
+
+<main class="Main">
+    <h2>[ МОДУЛЬ 4 // КАРТА ЛАГЕРЯ ]</h2>
+    <p class="hint">Просканируйте секторы и изолируйте повреждённый узел до утечки данных</p>
+
+    <div class="workspace">
+        <div class="map-column">
+            <div class="box-title">ПЕРИМЕТР // 9 СЕКТОРОВ</div>
+            <div class="map-grid" id="mapGrid"></div>
+        </div>
+
+        <div class="info-column">
+            <div class="box-title">ИНСПЕКТОР СЕКТОРА</div>
+            <div class="map-info">
+                <div id="sectorDetail">Выберите любой сектор на карте слева для диагностики.</div>
+                <div class="info-actions">
+                    <button class="btn-action" id="scanBtn" disabled>СКАНИРОВАТЬ</button>
+                    <button class="btn-action" id="isolateBtn" disabled>ИЗОЛИРОВАТЬ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="status-bar" id="status">СТАТУС ПЕРИМЕТРА: УТЕЧКА АКТИВНА</div>
+    <button id="nextBtn">НА ГЛАВНУЮ</button>
+</main>
+
+<footer>
+    GLASS HOUSE // ПРОТОТИП ПЛЕЙТЕСТА • 2026
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>«Стеклянная стена»</title>
+    <link rel="stylesheet" href="/CSS/wall.css">
+    <script src="JS/wall.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="Logo">
+        <h1>Glass House // SYS_12</h1>
+    </div>
+
+    <nav class="navigation-header">
+        <a href="index.html">«Главная»</a>
+        <a href="shadow.html">«Ключ из теней»</a>
+        <a href="wall.html" class="active">«Стеклянная стена»</a>
+        <a href="scale.html">«Шкала полезности»</a>
+        <a href="map.html">«Карта лагеря»</a>
+        <button class="PlayTest" id="playtestBtn">ПЛЕЙТЕСТ</button>
+    </nav>
+</header>
+
+<main class="Main">
+    <h2>[ МОДУЛЬ 2 // СТЕКЛЯННАЯ СТЕНА ]</h2>
+    <p class="hint">Задайте вопросы двум операторам за перегородкой и определите, кто из них скрытый ИИ</p>
+
+    <div class="workspace">
+        <div class="box-wrapper">
+            <div class="box-title">КАНАЛ СВЯЗИ // ДОПРОС</div>
+            <div class="wall-panel">
+                <div class="chat-log" id="wallChat">
+                    <div class="msg">СИСТЕМА: Соединение установлено. Задайте минимум 2 вопроса, чтобы выявить аномалию.</div>
+                </div>
+                <div class="question-list">
+                    <button class="q-btn" onclick="askQuestion('coffee')">&gt; Какой на вкус утренний кофе в секторе B?</button>
+                    <button class="q-btn" onclick="askQuestion('error')">&gt; Что ты делаешь, если напарник ошибся в отчёте?</button>
+                    <button class="q-btn" onclick="askQuestion('night')">&gt; Почему ты не спал в 03:14?</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="box-wrapper">
+            <div class="box-title">ТЕРМИНАЛЫ // ИДЕНТИФИКАЦИЯ</div>
+            <div class="wall-panel">
+                <div class="suspect-card">
+                    <div class="suspect-header">
+                        <span>ОБЪЕКТ A // ВИКТОР</span>
+                        <span>ПУЛЬС: 74 BPM</span>
+                    </div>
+                    <div class="suspect-desc">Старший инженер. На смене 11 часов.</div>
+                    <button class="btn-action" onclick="accuseSuspect('A')">ОТМЕТИТЬ КАК ИИ</button>
+                </div>
+
+                <div class="suspect-card">
+                    <div class="suspect-header">
+                        <span>ОБЪЕКТ B // ЭЛАЙ</span>
+                        <span>ПУЛЬС: 68 BPM</span>
+                    </div>
+                    <div class="suspect-desc">Оператор датчиков. Без пропусков за 90 дней.</div>
+                    <button class="btn-action" onclick="accuseSuspect('B')">ОТМЕТИТЬ КАК ИИ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="status-bar" id="status">СТАТУС АНАЛИЗА: ИИ НЕ ВЫЯВЛЕН</div>
+    <button id="nextBtn">ДАЛЬШЕ</button>
+</main>
+
+<footer>
+    GLASS HOUSE // ПРОТОТИП ПЛЕЙТЕСТА • 2026
+</footer>
+</body>
+</html>
